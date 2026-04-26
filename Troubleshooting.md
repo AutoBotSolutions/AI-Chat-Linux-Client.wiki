@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This guide covers common issues and their solutions for Chat Linux Client.
 
 ## Table of Contents
